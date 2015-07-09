@@ -1,0 +1,4 @@
+Abstract:
+	In today’s world people want to connect their love ones. As we already know that there are many websites helping them to connect share things. Social media website use for communication between different people. We are proposing a website that it helps to connect with other people so that they can share things like things and communicate with them. In a broad perspective way we are making a website which itself have the ability to act like a face book site.   
+Introduction:
+	Life is so fast that we cannot able to find people for communicate and to understand their feelings. ”It is easy to break rather that to build”. 
